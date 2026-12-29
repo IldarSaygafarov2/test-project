@@ -1,0 +1,8 @@
+<section class="card">
+  <img src="{{ obj.get_photo }}" class="card-img-top" alt="..." height="350">
+  <div class="card-body">
+    <h4 class="card-title">{{ obj.name }}</h4>
+    <p class="card-text">{{ obj.short_description }}</p>
+    <a href="{% url 'article-detail' article_id=obj.id %}" class="btn-solid theme-primary">Подробнее</a>
+  </div>
+</section>
